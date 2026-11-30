@@ -17,3 +17,12 @@ flowchart TD
 
 - The project record captures the concept. Hardware selection and implementation details are still open.
 - The diagram presents the intended task sequence.
+
+## Setup and verification
+
+1. Review the concept flow for approaching an object, picking it up, moving to a target, and releasing it.
+2. Record the electronics, mechanism, and pin allocation once a prototype design has been selected.
+
+## Configuration notes
+
+- The project folder is empty. The concept title is available, but there is no source revision, pin map, or build procedure.
