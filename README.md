@@ -18,6 +18,14 @@ flowchart TD
 - The project record captures the concept. Hardware selection and implementation details are still open.
 - The diagram presents the intended task sequence.
 
+## Components
+
+The project record is at concept or design stage. The component selection remains open.
+
+## Pin assignments
+
+Pin allocation is pending in the available project records.
+
 ## Setup and verification
 
 1. Review the concept flow for approaching an object, picking it up, moving to a target, and releasing it.
@@ -26,3 +34,7 @@ flowchart TD
 ## Configuration notes
 
 - The project folder is empty. The concept title is available, but there is no source revision, pin map, or build procedure.
+
+## Release notes
+
+- Concept only. The project directory contains no verified component list, pin assignments, source, or build image.
